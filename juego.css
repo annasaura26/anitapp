@@ -1,0 +1,25 @@
+body{
+    background: linear-gradient(to right,#2f0128, #73436e);
+    font-family:Arial, Helvetica, sans-serif;
+      
+}
+
+h1{
+    color:white;
+    font-size:50px;
+}
+
+img{
+    background-color:white;
+    border-radius:100px;
+}
+
+p{
+    font-size:30px;
+    color:white;
+}
+
+.input-juego::placeholder{
+    text-align: center;
+}
+
